@@ -1,0 +1,10 @@
+{
+  "$schema": "https://cloud.uipath.com/draft/2024-12/entry-point",
+  "entryPoints": [
+    {
+      "filePath": "Extract Email Without Regex.xaml",
+      "uniqueId": "a9173ee2-b531-48f8-8b05-120bfc019d0c",
+      "type": "process"
+    }
+  ]
+}

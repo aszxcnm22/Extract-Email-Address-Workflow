@@ -1,0 +1,6 @@
+{
+  "Name": "Extract Email Address Workflow",
+  "ProjectType": "Process",
+  "Description": "Blank Process",
+  "MainFile": "Extract Email Without Regex.xaml"
+}
